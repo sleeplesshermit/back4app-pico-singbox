@@ -1,0 +1,8 @@
+{
+  "name": "pico-singbox",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tunnel pico node with sing-box core",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" }
+}
